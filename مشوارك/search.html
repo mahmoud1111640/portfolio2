@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ابحث عن توصيلة - مشوارك</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="animated-background">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🚗 مشوارك</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="search.html" class="active">ابحث عن توصيلة</a></li>
+                <li><a href="add-driver.html">أضف سائق</a></li>
+                <li><a href="reviews.html">التقييمات</a></li>
+                <li><a href="login.html" class="btn-login">تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- قسم البحث -->
+    <section class="search-section">
+        <div class="container">
+            <h2 class="page-title">ابحث عن توصيلة واحجز رحلتك</h2>
+            <div class="search-form-container">
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="from">من أين؟</label>
+                        <input type="text" id="from" placeholder="مثال: ميدان التحرير، القاهرة" required>
+                        <span class="input-icon">📍</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="to">إلى أين؟</label>
+                        <input type="text" id="to" placeholder="مثال: مطار القاهرة الدولي" required>
+                        <span class="input-icon">🎯</span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">التاريخ</label>
+                            <input type="date" id="date" required>
+                            <span class="input-icon">📅</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">الوقت</label>
+                            <input type="time" id="time" required>
+                            <span class="input-icon">🕐</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="passengers">عدد الركاب</label>
+                        <select id="passengers" required>
+                            <option value="1">1 راكب</option>
+                            <option value="2">2 راكب</option>
+                            <option value="3">3 راكب</option>
+                            <option value="4">4 راكب</option>
+                            <option value="5+">5+ راكب</option>
+                        </select>
+                        <span class="input-icon">👥</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">ابحث عن رحلة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- نتائج البحث -->
+    <section class="results-section">
+        <div class="container">
+            <h3 class="section-subtitle">الرحلات المتاحة</h3>
+            <div class="results-grid">
+                <!-- رحلة 1 -->
+                <div class="trip-card">
+                    <div class="trip-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">👨‍✈️</div>
+                            <div>
+                                <h4>أحمد محمد</h4>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.9 (234 تقييم)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trip-price">
+                            <span class="price">150</span>
+                            <span class="currency">جنيه</span>
+                        </div>
+                    </div>
+                    <div class="trip-details">
+                        <div class="route">
+                            <div class="route-point">
+                                <span class="point-icon">📍</span>
+                                <span>ميدان التحرير، القاهرة</span>
+                            </div>
+                            <div class="route-line"></div>
+                            <div class="route-point">
+                                <span class="point-icon">🎯</span>
+                                <span>مطار القاهرة الدولي</span>
+                            </div>
+                        </div>
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="info-icon">🚗</span>
+                                <span>هيونداي إلنترا 2023</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">⏱️</span>
+                                <span>45 دقيقة</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">👥</span>
+                                <span>4 مقاعد</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trip-features">
+                        <span class="feature-badge">✓ مكيف</span>
+                        <span class="feature-badge">✓ WiFi</span>
+                        <span class="feature-badge">✓ دفع إلكتروني</span>
+                    </div>
+                    <button class="btn btn-primary btn-block">احجز الآن</button>
+                </div>
+
+                <!-- رحلة 2 -->
+                <div class="trip-card">
+                    <div class="trip-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">👨‍✈️</div>
+                            <div>
+                                <h4>محمود علي</h4>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.8 (189 تقييم)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trip-price">
+                            <span class="price">180</span>
+                            <span class="currency">جنيه</span>
+                        </div>
+                    </div>
+                    <div class="trip-details">
+                        <div class="route">
+                            <div class="route-point">
+                                <span class="point-icon">📍</span>
+                                <span>ميدان التحرير، القاهرة</span>
+                            </div>
+                            <div class="route-line"></div>
+                            <div class="route-point">
+                                <span class="point-icon">🎯</span>
+                                <span>مطار القاهرة الدولي</span>
+                            </div>
+                        </div>
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="info-icon">🚗</span>
+                                <span>تويوتا كامري 2024</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">⏱️</span>
+                                <span>40 دقيقة</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">👥</span>
+                                <span>4 مقاعد</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trip-features">
+                        <span class="feature-badge">✓ مكيف</span>
+                        <span class="feature-badge">✓ WiFi</span>
+                        <span class="feature-badge">✓ شاحن</span>
+                        <span class="feature-badge">✓ دفع إلكتروني</span>
+                    </div>
+                    <button class="btn btn-primary btn-block">احجز الآن</button>
+                </div>
+
+                <!-- رحلة 3 -->
+                <div class="trip-card">
+                    <div class="trip-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">👨‍✈️</div>
+                            <div>
+                                <h4>خالد حسن</h4>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-text">5.0 (312 تقييم)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trip-price">
+                            <span class="price">200</span>
+                            <span class="currency">جنيه</span>
+                        </div>
+                    </div>
+                    <div class="trip-details">
+                        <div class="route">
+                            <div class="route-point">
+                                <span class="point-icon">📍</span>
+                                <span>ميدان التحرير، القاهرة</span>
+                            </div>
+                            <div class="route-line"></div>
+                            <div class="route-point">
+                                <span class="point-icon">🎯</span>
+                                <span>مطار القاهرة الدولي</span>
+                            </div>
+                        </div>
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="info-icon">🚗</span>
+                                <span>مرسيدس بنز E-Class 2023</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">⏱️</span>
+                                <span>35 دقيقة</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">👥</span>
+                                <span>4 مقاعد</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trip-features">
+                        <span class="feature-badge">✓ مكيف</span>
+                        <span class="feature-badge">✓ WiFi</span>
+                        <span class="feature-badge">✓ شاحن</span>
+                        <span class="feature-badge">✓ مياه مجانية</span>
+                        <span class="feature-badge">✓ دفع إلكتروني</span>
+                    </div>
+                    <button class="btn btn-primary btn-block">احجز الآن</button>
+                </div>
+
+                <!-- رحلة 4 -->
+                <div class="trip-card">
+                    <div class="trip-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">👨‍✈️</div>
+                            <div>
+                                <h4>يوسف إبراهيم</h4>
+                                <div class="rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-text">4.7 (156 تقييم)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trip-price">
+                            <span class="price">130</span>
+                            <span class="currency">جنيه</span>
+                        </div>
+                    </div>
+                    <div class="trip-details">
+                        <div class="route">
+                            <div class="route-point">
+                                <span class="point-icon">📍</span>
+                                <span>ميدان التحرير، القاهرة</span>
+                            </div>
+                            <div class="route-line"></div>
+                            <div class="route-point">
+                                <span class="point-icon">🎯</span>
+                                <span>مطار القاهرة الدولي</span>
+                            </div>
+                        </div>
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="info-icon">🚗</span>
+                                <span>شيفروليه أفيو 2022</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">⏱️</span>
+                                <span>50 دقيقة</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-icon">👥</span>
+                                <span>4 مقاعد</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trip-features">
+                        <span class="feature-badge">✓ مكيف</span>
+                        <span class="feature-badge">✓ دفع إلكتروني</span>
+                    </div>
+                    <button class="btn btn-primary btn-block">احجز الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>مشوارك</h3>
+                    <p>منصة حجز المواصلات الخاصة الرائدة في مصر</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="search.html">ابحث عن توصيلة</a></li>
+                        <li><a href="add-driver.html">أضف سائق</a></li>
+                        <li><a href="reviews.html">التقييمات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p>📞 19666</p>
+                    <p>📧 info@mashwark.com</p>
+                    <p>📍 القاهرة، مصر</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مشوارك. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

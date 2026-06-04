@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - مشوارك</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="animated-background">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🚗 مشوارك</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="search.html">ابحث عن توصيلة</a></li>
+                <li><a href="add-driver.html">أضف سائق</a></li>
+                <li><a href="reviews.html">التقييمات</a></li>
+                <li><a href="login.html" class="btn-login active">تسجيل الدخول</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- قسم تسجيل الدخول -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <!-- تسجيل الدخول -->
+                <div class="auth-card">
+                    <h2 class="auth-title">تسجيل الدخول</h2>
+                    <p class="auth-subtitle">مرحباً بعودتك إلى مشوارك</p>
+                    <form class="auth-form">
+                        <div class="form-group">
+                            <label for="login-email">البريد الإلكتروني أو رقم الهاتف</label>
+                            <input type="text" id="login-email" placeholder="example@email.com أو 01XXXXXXXXX" required>
+                            <span class="input-icon">📧</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">كلمة المرور</label>
+                            <input type="password" id="login-password" placeholder="أدخل كلمة المرور" required>
+                            <span class="input-icon">🔒</span>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox"> تذكرني
+                            </label>
+                            <a href="#" class="forgot-password">نسيت كلمة المرور؟</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-block">تسجيل الدخول</button>
+                        <div class="auth-divider">
+                            <span>أو</span>
+                        </div>
+                        <button type="button" class="btn btn-social btn-block">
+                            <span>📱</span> تسجيل الدخول برقم الهاتف
+                        </button>
+                    </form>
+                </div>
+
+                <!-- إنشاء حساب -->
+                <div class="auth-card">
+                    <h2 class="auth-title">إنشاء حساب جديد</h2>
+                    <p class="auth-subtitle">انضم إلى منصة مشوارك اليوم</p>
+                    
+                    <!-- اختيار نوع الحساب -->
+                    <div class="account-type-selector">
+                        <button type="button" class="account-type-btn active" data-type="customer">
+                            <span class="account-icon">👤</span>
+                            <span>عميل</span>
+                        </button>
+                        <button type="button" class="account-type-btn" data-type="driver">
+                            <span class="account-icon">🚗</span>
+                            <span>سائق</span>
+                        </button>
+                    </div>
+
+                    <!-- نموذج إنشاء حساب عميل -->
+                    <form class="auth-form register-form" id="customer-form">
+                        <div class="form-group">
+                            <label for="reg-name">الاسم الكامل</label>
+                            <input type="text" id="reg-name" placeholder="مثال: أحمد محمد علي" required>
+                            <span class="input-icon">👤</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-phone">رقم الهاتف</label>
+                            <input type="tel" id="reg-phone" placeholder="01XXXXXXXXX" required>
+                            <span class="input-icon">📱</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-email">البريد الإلكتروني</label>
+                            <input type="email" id="reg-email" placeholder="example@email.com" required>
+                            <span class="input-icon">📧</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-password">كلمة المرور</label>
+                            <input type="password" id="reg-password" placeholder="8 أحرف على الأقل" required>
+                            <span class="input-icon">🔒</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-confirm-password">تأكيد كلمة المرور</label>
+                            <input type="password" id="reg-confirm-password" placeholder="أعد إدخال كلمة المرور" required>
+                            <span class="input-icon">🔒</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required> أوافق على <a href="#">الشروط والأحكام</a> و <a href="#">سياسة الخصوصية</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-block">إنشاء حساب</button>
+                    </form>
+
+                    <!-- نموذج إنشاء حساب سائق -->
+                    <form class="auth-form register-form hidden" id="driver-form">
+                        <div class="form-group">
+                            <label for="driver-reg-name">الاسم الكامل</label>
+                            <input type="text" id="driver-reg-name" placeholder="مثال: محمود أحمد حسن" required>
+                            <span class="input-icon">👤</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-phone">رقم الهاتف</label>
+                            <input type="tel" id="driver-reg-phone" placeholder="01XXXXXXXXX" required>
+                            <span class="input-icon">📱</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-email">البريد الإلكتروني</label>
+                            <input type="email" id="driver-reg-email" placeholder="example@email.com" required>
+                            <span class="input-icon">📧</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-national-id">الرقم القومي</label>
+                            <input type="text" id="driver-reg-national-id" placeholder="14 رقم" required>
+                            <span class="input-icon">🆔</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-license">رقم رخصة القيادة</label>
+                            <input type="text" id="driver-reg-license" placeholder="رقم رخصة القيادة" required>
+                            <span class="input-icon">📄</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-password">كلمة المرور</label>
+                            <input type="password" id="driver-reg-password" placeholder="8 أحرف على الأقل" required>
+                            <span class="input-icon">🔒</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="driver-reg-confirm-password">تأكيد كلمة المرور</label>
+                            <input type="password" id="driver-reg-confirm-password" placeholder="أعد إدخال كلمة المرور" required>
+                            <span class="input-icon">🔒</span>
+                        </div>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" required> أوافق على <a href="#">الشروط والأحكام</a> و <a href="#">سياسة الخصوصية</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large btn-block">إنشاء حساب سائق</button>
+                        <p class="form-note">سيتم التحقق من معلوماتك خلال 24-48 ساعة</p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- مزايا الحساب -->
+            <div class="account-benefits">
+                <h3 class="section-subtitle">مزايا إنشاء حساب في مشوارك</h3>
+                <div class="benefits-list">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">⚡</span>
+                        <span>حجز أسرع مع حفظ معلوماتك</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">📊</span>
+                        <span>تتبع تاريخ رحلاتك</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">💳</span>
+                        <span>طرق دفع متعددة وآمنة</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🎁</span>
+                        <span>عروض حصرية وخصومات</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">⭐</span>
+                        <span>نقاط مكافآت لكل رحلة</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🔔</span>
+                        <span>إشعارات فورية عن الرحلات</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>مشوارك</h3>
+                    <p>منصة حجز المواصلات الخاصة الرائدة في مصر</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="search.html">ابحث عن توصيلة</a></li>
+                        <li><a href="add-driver.html">أضف سائق</a></li>
+                        <li><a href="reviews.html">التقييمات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p>📞 19666</p>
+                    <p>📧 info@mashwark.com</p>
+                    <p>📍 القاهرة، مصر</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مشوارك. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
